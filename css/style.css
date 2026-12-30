@@ -1,0 +1,49 @@
+*
+{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+h2 {
+    width: 200px;
+    height: 50;
+  background: black;
+    font-family: serif;
+    font-size: 50px;
+    font-weight: 600;
+    text-align: center;
+    margin: 20px 20px;
+    border-radius: 20px;  
+    margin-left: 100px;
+    color: white;
+}
+
+
+#increment {
+    width: 150px;
+    height: 25;
+    background: rgb(70, 4, 70);
+    font-family: serif;
+    font-size: 25px;
+    font-weight: 600;
+    text-align: center;
+    padding:25px;
+    margin: 20px 20px;
+    border-radius: 20px; 
+    color: white; 
+}
+
+#decrement {
+    width: 150px;
+    height: 25;
+    background: rgb(70, 4, 70);
+    font-family: serif;
+    font-size: 25px;
+    font-weight: 600;
+    text-align: center;
+    padding:25px;
+    margin: 20px 20px;
+    border-radius: 20px;  
+    color:white;
+}
