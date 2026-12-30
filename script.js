@@ -16,4 +16,28 @@ decrement.addEventListener("click", () => {
     } else {
         alert("not less than zero");
     }
-  });
+});
+  
+//delte part//
+
+let dltText = document.getElementById("dltText");
+let dltinputBox = document.getElementById("dltinputBox");
+let btn = document.getElementById("btn");
+
+dltinputBox.addEventListener('keyup', () => {
+    let inputValue = dltinputBox.Value
+
+    if (inputValue == "Delete") {
+        btn.removeAttribute("disabled")
+    }
+    else {
+        btn.setAttribute("disabled",true)
+    }
+   
+})
+
+btn.addEventListener("click", () => {
+    dltText.style.display = "none"
+    dltinputBox.value=''
+    
+})

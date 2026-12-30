@@ -4,11 +4,20 @@
     padding: 0;
     box-sizing: border-box;
 }
+/* //increment _ decrement part here// */
+h1 {
+    font-weight: 700;
+    font-size: large;
+    color: blueviolet;
+    margin-top: 20px;
+    background:lightgoldenrodyellow;
+  }
+
 
 h2 {
     width: 200px;
     height: 50;
-  background: black;
+    background: black;
     font-family: serif;
     font-size: 50px;
     font-weight: 600;
@@ -47,3 +56,5 @@ h2 {
     border-radius: 20px;  
     color:white;
 }
+
+/* //delete part// */
