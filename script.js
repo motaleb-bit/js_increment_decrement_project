@@ -18,26 +18,26 @@ decrement.addEventListener("click", () => {
     }
 });
   
-//delte part//
+// //delte part//
 
-let dltText = document.getElementById("dltText");
-let dltinputBox = document.getElementById("dltinputBox");
-let btn = document.getElementById("btn");
+// let dltText = document.getElementById("dltText");
+// let dltinputBox = document.getElementById("dltinputBox");
+// let btn = document.getElementById("btn");
 
-dltinputBox.addEventListener('keyup', () => {
-    let inputValue = dltinputBox.Value
+// dltinputBox.addEventListener('keyup', () => {
+//     let inputValue = dltinputBox.Value
 
-    if (inputValue == "Delete") {
-        btn.removeAttribute("disabled")
-    }
-    else {
-        btn.setAttribute("disabled",true)
-    }
+//     if (inputValue == "Delete") {
+//         btn.removeAttribute("disabled")
+//     }
+//     else {
+//         btn.setAttribute("disabled",true)
+//     }
    
-})
+// })
 
-btn.addEventListener("click", () => {
-    dltText.style.display = "none"
-    dltinputBox.value=''
+// btn.addEventListener("click", () => {
+//     dltText.style.display = "none"
+//     dltinputBox.value=''
     
-})
+// })
